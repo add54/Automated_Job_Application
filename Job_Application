@@ -1,0 +1,13 @@
+luxembourg-job-auto-apply/
+├── .github/
+│   └── workflows/
+│       └── auto-apply.yml
+├── src/
+│   ├── scraper.js
+│   ├── emailjs.js
+│   └── config.js
+├── jobs/
+│   └── jobs.json
+├── applications/
+│   └── applications.json
+└── package.json
