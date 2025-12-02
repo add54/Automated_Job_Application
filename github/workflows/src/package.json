@@ -1,0 +1,17 @@
+{
+  "name": "luxembourg-job-auto-apply",
+  "version": "1.0.0",
+  "description": "Automated job application system for Luxembourg IT positions",
+  "type": "module",
+  "main": "src/scraper.js",
+  "scripts": {
+    "start": "node src/scraper.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["jobs", "automation", "luxembourg", "scraping"],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "@emailjs/nodejs": "^2.2.0"
+  }
+}
